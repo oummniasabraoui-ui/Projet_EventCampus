@@ -1,7 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit';
- 
-const vide = { liste: [], statut: 'succeeded', erreur: null };
- 
+import evenementsReducer from './evenementsSlice';
+
 export const store = configureStore({
-  reducer: { evenements: (state = vide) => state },
+  reducer: { evenements: evenementsReducer },
 });
